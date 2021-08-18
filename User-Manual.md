@@ -1,6 +1,5 @@
 # FOQAT <img src="https://s1.ax1x.com/2020/08/31/dLqtdf.png" align="right" width="120" />
 
-
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4735828.svg)](https://doi.org/10.5281/zenodo.4735828)
 ![Language](https://img.shields.io/badge/Language-R-blue.svg) 
 [![CRAN
@@ -14,7 +13,9 @@ version](https://img.shields.io/badge/devel-1.7.1-orange.svg)](https://github.co
 [![Gitter
 chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/foqater/community)
 
-## Please update to v1.7.1 through Github!
+### Please update to v1.7.1 through Github!
+
+### 中文说明手册👉[点此跳转](https://https://www.yuque.com/tich/foqat)  
 
 ## Tableof Contents
 * [GENERAL OVERVIEW](#general-overview)

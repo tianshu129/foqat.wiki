@@ -15,7 +15,7 @@ chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/foqater/c
 
 ### Please update to v1.7.1 through Github!
 
-### 中文说明手册👉[点此跳转](yuque.com/tich/foqat)  
+### 中文说明手册👉[点此跳转](https://www.yuque.com/tich/foqat)  
 
 ## Tableof Contents
 * [GENERAL OVERVIEW](#general-overview)

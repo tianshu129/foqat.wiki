@@ -13,7 +13,7 @@ version](https://img.shields.io/badge/devel-1.7.1-orange.svg)](https://github.co
 [![Gitter
 chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/foqater/community)
 
-### Please update to v1.7.1 through Github!
+### Please update to v1.7.1!
 
 ### 中文说明手册👉[点此跳转](https://www.yuque.com/tich/foqat)  
 
